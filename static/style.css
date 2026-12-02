@@ -33,3 +33,7 @@ input,select,textarea{min-width:0;max-width:100%}
 @media(max-width:480px){.formgrid{grid-template-columns:minmax(0,1fr)}.formgrid>button{width:100%}.actions input{flex:1 1 100%}.panelhead .actions{gap:6px}.panelhead .actions button{padding:8px 10px}.graph{height:300px}.dialog-actions{flex-wrap:wrap}.metric{padding:11px}.metric small{line-height:1.35}.source{padding:10px}.feature{margin-top:14px}}
 @media print{#nav-toggle,#actions-toggle,#nav-backdrop{display:none!important}}
 @media(max-width:800px){.graph:not(.is-fit) svg{touch-action:none}.graph.is-fit svg{touch-action:pan-y}.graph .node:focus-visible{outline:2px solid var(--accent);outline-offset:2px}}
+
+/* Fit the entire graph to its viewport; normal zoom remains scrollable. */
+.graph.is-fit{display:block;overflow:hidden}
+.graph.is-fit svg{width:100%!important;height:100%!important;min-width:0!important;min-height:0!important}
