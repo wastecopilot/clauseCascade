@@ -17,3 +17,5 @@ ClauseCascadeV*/
 ClauseCascade_Gemini_*/
 ClauseCascade_V*_Fix*/
 *.zip
+
+dependency-inventory.json

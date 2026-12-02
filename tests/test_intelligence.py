@@ -1,4 +1,4 @@
-﻿import unittest,json,tempfile,os
+import unittest,json,tempfile,os
 from pathlib import Path
 from unittest.mock import patch
 from engine import Portfolio,MemoryGraph,RelateGraph
@@ -36,4 +36,3 @@ class IntelligenceTests(unittest.TestCase):
     def test_upload_consent(self):
         with tempfile.TemporaryDirectory() as d,TestClient(create_app(True,d)) as c:
             r=c.post('/api/documents',files={'files':('test.txt',b'text')},data={'consent':'false'});self.assertEqual(r.status_code,400)
-
