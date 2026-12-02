@@ -1,0 +1,793 @@
+{
+  "scope": "Authored fictional evidence sets; equal six-clause retrieval budget; hashed-token vectors; citation overlap does not establish answer accuracy.",
+  "generated": true,
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "results": [
+    {
+      "method": "keyword",
+      "cases": [
+        {
+          "query": "production delivery",
+          "retrieved": [
+            "delivery",
+            "acceptance",
+            "launch",
+            "training"
+          ],
+          "expected": [
+            "delivery",
+            "acceptance",
+            "launch",
+            "payment",
+            "vendor",
+            "penalty"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 0.5,
+          "answer": "Production delivery is governed by clause 'delivery', with downstream obligations specified in 'acceptance' for acceptance testing and 'launch' for service activation.",
+          "citations": [
+            "acceptance",
+            "delivery",
+            "launch"
+          ],
+          "citation_recall": 0.5,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1459.42
+        },
+        {
+          "query": "acceptance testing",
+          "retrieved": [
+            "acceptance",
+            "vendor",
+            "payment"
+          ],
+          "expected": [
+            "acceptance",
+            "payment",
+            "vendor"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Acceptance testing is governed by the 'Acceptance testing' provision, which establishes that testing completes seven calendar days after production delivery. The downstream obligations resulting from this completion include the vendor support handover, which occurs three calendar days after acceptance testing completes, and the final customer payment of USD 80,000, which is payable fourteen calendar days after acceptance testing completes.",
+          "citations": [
+            "acceptance",
+            "payment",
+            "vendor"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 2426.97
+        },
+        {
+          "query": "service activation",
+          "retrieved": [
+            "launch",
+            "penalty",
+            "charge0",
+            "charge1",
+            "charge2",
+            "charge3"
+          ],
+          "expected": [
+            "launch",
+            "penalty"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Service activation is governed by the 'Service activation' provision (launch), which states it occurs two calendar days after production delivery. The downstream obligation is defined in the 'Late activation charge' provision (penalty), which states that a delay in service activation exceeding five calendar days incurs USD 500 per excess day, capped at USD 10,000.",
+          "citations": [
+            "launch",
+            "penalty"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1454.22
+        },
+        {
+          "query": "security certification",
+          "retrieved": [
+            "review0",
+            "work0",
+            "pay0",
+            "charge0"
+          ],
+          "expected": [
+            "work0",
+            "review0",
+            "pay0",
+            "charge0"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "The relevant provision for security certification is 'Security certification' (work0), which requires completion by 2027-01-15. Downstream obligations include 'Security certification approval' (review0), which dictates approval completes five calendar days after certification; 'Security certification settlement' (pay0), which requires a USD 12000 payment ten calendar days after approval; and 'Security certification delay charge' (charge0), which imposes a penalty of USD 200 per excess day (capped at USD 5000) for approval delays beyond 2 calendar days.",
+          "citations": [
+            "charge0",
+            "pay0",
+            "review0",
+            "work0"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1311.35
+        },
+        {
+          "query": "data migration",
+          "retrieved": [
+            "review1",
+            "work1",
+            "pay1",
+            "charge1"
+          ],
+          "expected": [
+            "work1",
+            "review1",
+            "pay1",
+            "charge1"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Data migration must be completed on 2027-01-19 (work1). Approval for data migration completes five calendar days after data migration (review1), which triggers downstream obligations: USD 17000 is payable ten calendar days after data migration approval (pay1), and approval delays beyond 3 calendar days incur USD 250 per excess day capped at USD 5000 (charge1).",
+          "citations": [
+            "charge1",
+            "pay1",
+            "review1",
+            "work1"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1077.84
+        },
+        {
+          "query": "disaster recovery",
+          "retrieved": [
+            "review2",
+            "work2",
+            "pay2",
+            "charge2"
+          ],
+          "expected": [
+            "work2",
+            "review2",
+            "pay2",
+            "charge2"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "The provisions relevant to disaster recovery include the completion of disaster recovery on 2027-01-23 (work2). Its downstream obligations include: approval completing five calendar days after disaster recovery (review2); a payment of USD 22000 payable ten calendar days after disaster recovery approval (pay2); and approval delays beyond 4 calendar days incurring USD 300 per excess day capped at USD 5000 (charge2).",
+          "citations": [
+            "charge2",
+            "pay2",
+            "review2",
+            "work2"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1488.87
+        },
+        {
+          "query": "regional rollout",
+          "retrieved": [
+            "review3",
+            "work3",
+            "pay3",
+            "charge3"
+          ],
+          "expected": [
+            "work3",
+            "review3",
+            "pay3",
+            "charge3"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Regional rollout is governed by provision 'Regional rollout' (work3), which requires completion by 2027-01-27. Its downstream obligations include Regional rollout approval occurring five calendar days after rollout (review3), payment of USD 27000 ten calendar days after approval (pay3), and delay charges of USD 350 per excess day (capped at USD 5000) for approval delays beyond 5 calendar days (charge3).",
+          "citations": [
+            "charge3",
+            "pay3",
+            "review3",
+            "work3"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1315.44
+        },
+        {
+          "query": "hardware provisioning",
+          "retrieved": [
+            "review4",
+            "work4",
+            "pay4",
+            "charge4"
+          ],
+          "expected": [
+            "work4",
+            "review4",
+            "pay4",
+            "charge4"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Hardware provisioning is governed by work4, which requires completion by 2027-01-31. Downstream obligations include: approval completion five calendar days after hardware provisioning (review4); payment of USD 32,000 ten calendar days after hardware provisioning approval (pay4); and delay charges for approval delays beyond 6 calendar days incurring USD 400 per excess day capped at USD 5000 (charge4).",
+          "citations": [
+            "charge4",
+            "pay4",
+            "review4",
+            "work4"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1469.92
+        },
+        {
+          "query": "customer onboarding",
+          "retrieved": [
+            "review5",
+            "work5",
+            "pay5",
+            "charge5",
+            "payment"
+          ],
+          "expected": [
+            "work5",
+            "review5",
+            "pay5",
+            "charge5"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Customer onboarding is governed by clause work5 (requiring completion by 2027-02-04), which triggers downstream obligations including review5 (approval completes five calendar days after onboarding), pay5 (USD 37000 payable ten calendar days after approval), and charge5 (approval delays beyond 7 calendar days incur USD 450 per excess day capped at USD 5000).",
+          "citations": [
+            "charge5",
+            "pay5",
+            "review5",
+            "work5"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1212.43
+        }
+      ],
+      "mean_retrieval_recall": 0.9444444444444444,
+      "mean_citation_recall": 0.9444444444444444
+    },
+    {
+      "method": "vector",
+      "cases": [
+        {
+          "query": "production delivery",
+          "retrieved": [
+            "delivery",
+            "launch",
+            "acceptance",
+            "training",
+            "penalty",
+            "work0"
+          ],
+          "expected": [
+            "delivery",
+            "acceptance",
+            "launch",
+            "payment",
+            "vendor",
+            "penalty"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 0.6666666666666666,
+          "answer": "The relevant provision for production delivery is 'Production delivery' (delivery), which requires the supplier to deliver the production build on 2027-01-15. The downstream obligations tied to this production delivery include 'Service activation' (launch), which occurs two calendar days after delivery, and 'Acceptance testing' (acceptance), which completes seven calendar days after delivery. Furthermore, 'Late activation charge' (penalty) establishes that a delay in service activation exceeding five calendar days incurs a penalty.",
+          "citations": [
+            "acceptance",
+            "delivery",
+            "launch",
+            "penalty"
+          ],
+          "citation_recall": 0.6666666666666666,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1594.6
+        },
+        {
+          "query": "acceptance testing",
+          "retrieved": [
+            "acceptance",
+            "payment",
+            "vendor",
+            "work4",
+            "work2",
+            "work3"
+          ],
+          "expected": [
+            "acceptance",
+            "payment",
+            "vendor"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Acceptance testing is covered by provision 'acceptance', which specifies that it completes seven calendar days after production delivery. Its downstream obligations include final customer payment (payable fourteen calendar days after acceptance testing completes, per 'payment') and vendor support handover (occurring three calendar days after acceptance testing completes, per 'vendor').",
+          "citations": [
+            "acceptance",
+            "payment",
+            "vendor"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1326.21
+        },
+        {
+          "query": "service activation",
+          "retrieved": [
+            "launch",
+            "penalty",
+            "delivery",
+            "acceptance",
+            "payment",
+            "vendor"
+          ],
+          "expected": [
+            "launch",
+            "penalty"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Service activation is governed by the 'Service activation' provision, which states it occurs two calendar days after production delivery. The downstream obligation is specified in the 'Late activation charge' provision, which states that a delay in service activation exceeding five calendar days incurs USD 500 per excess day, capped at USD 10,000.",
+          "citations": [
+            "launch",
+            "penalty"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1087.06
+        },
+        {
+          "query": "security certification",
+          "retrieved": [
+            "work0",
+            "review0",
+            "pay0",
+            "charge0",
+            "charge1",
+            "charge5"
+          ],
+          "expected": [
+            "work0",
+            "review0",
+            "pay0",
+            "charge0"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Security certification must be completed on 2027-01-15 (work0), which has the downstream obligations of approval completing five calendar days after security certification (review0), payment of USD 12000 ten calendar days after security certification approval (pay0), and approval delays incurring USD 200 per excess day beyond 2 calendar days capped at USD 5000 (charge0).",
+          "citations": [
+            "charge0",
+            "pay0",
+            "review0",
+            "work0"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1576.02
+        },
+        {
+          "query": "data migration",
+          "retrieved": [
+            "work1",
+            "review1",
+            "pay1",
+            "work2",
+            "charge1",
+            "review2"
+          ],
+          "expected": [
+            "work1",
+            "review1",
+            "pay1",
+            "charge1"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Data migration (work1) must be completed on 2027-01-19, with downstream obligations including approval occurring five calendar days after data migration (review1), subsequent payment of USD 17000 ten calendar days after data migration approval (pay1), and potential delay charges of USD 250 per excess day (capped at USD 5000) for approval delays beyond 3 calendar days (charge1).",
+          "citations": [
+            "charge1",
+            "pay1",
+            "review1",
+            "work1"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 2826.02
+        },
+        {
+          "query": "disaster recovery",
+          "retrieved": [
+            "pay2",
+            "work2",
+            "review2",
+            "charge2",
+            "acceptance",
+            "delivery"
+          ],
+          "expected": [
+            "work2",
+            "review2",
+            "pay2",
+            "charge2"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "The provisions relevant to disaster recovery and its downstream obligations include the disaster recovery completion date (work2), disaster recovery approval and its completion timeline (review2), the USD 22,000 payment due ten calendar days after disaster recovery approval (pay2), and the delay charges incurred if approval is delayed beyond 4 calendar days (charge2).",
+          "citations": [
+            "charge2",
+            "pay2",
+            "review2",
+            "work2"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1440.29
+        },
+        {
+          "query": "regional rollout",
+          "retrieved": [
+            "pay3",
+            "work3",
+            "review3",
+            "pay5",
+            "vendor",
+            "charge3"
+          ],
+          "expected": [
+            "work3",
+            "review3",
+            "pay3",
+            "charge3"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "The provisions relevant to regional rollout include 'Regional rollout settlement' (pay3), 'Regional rollout' (work3), 'Regional rollout approval' (review3), and 'Regional rollout delay charge' (charge3). The downstream obligations supported by these provisions are that Regional rollout must be completed on 2027-01-27, approval completes five calendar days after Regional rollout, USD 27000 is payable ten calendar days after Regional rollout approval, and approval delays beyond 5 calendar days incur USD 350 per excess day capped at USD 5000.",
+          "citations": [
+            "charge3",
+            "pay3",
+            "review3",
+            "work3"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1840.56
+        },
+        {
+          "query": "hardware provisioning",
+          "retrieved": [
+            "work4",
+            "pay4",
+            "review4",
+            "charge4",
+            "acceptance",
+            "delivery"
+          ],
+          "expected": [
+            "work4",
+            "review4",
+            "pay4",
+            "charge4"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "The relevant provisions regarding hardware provisioning include the completion date for hardware provisioning (work4), its subsequent approval timeline (review4), the associated delay charges for approval (charge4), and the payment terms triggered by hardware provisioning approval (pay4).",
+          "citations": [
+            "charge4",
+            "pay4",
+            "review4",
+            "work4"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1430.56
+        },
+        {
+          "query": "customer onboarding",
+          "retrieved": [
+            "work5",
+            "pay5",
+            "review5",
+            "pay3",
+            "work3",
+            "charge5"
+          ],
+          "expected": [
+            "work5",
+            "review5",
+            "pay5",
+            "charge5"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Customer onboarding is governed by the completion date of 2027-02-04 (work5), approval completion five calendar days after onboarding (review5), a payment of USD 37000 due ten calendar days after onboarding approval (pay5), and delay charges for approval delays beyond 7 calendar days incurring USD 450 per excess day capped at USD 5000 (charge5).",
+          "citations": [
+            "charge5",
+            "pay5",
+            "review5",
+            "work5"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1083.79
+        }
+      ],
+      "mean_retrieval_recall": 0.9629629629629629,
+      "mean_citation_recall": 0.9629629629629629
+    },
+    {
+      "method": "hybrid",
+      "cases": [
+        {
+          "query": "production delivery",
+          "retrieved": [
+            "delivery",
+            "acceptance",
+            "launch",
+            "payment",
+            "vendor",
+            "penalty"
+          ],
+          "expected": [
+            "delivery",
+            "acceptance",
+            "launch",
+            "payment",
+            "vendor",
+            "penalty"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "The relevant provision for production delivery is 'Production delivery' (delivery), which requires the supplier to deliver the production build on 2027-01-15. Its downstream obligations include acceptance testing (acceptance), service activation (launch), final customer payment (payment), vendor support handover (vendor), and late activation charges (penalty).",
+          "citations": [
+            "acceptance",
+            "delivery",
+            "launch",
+            "payment",
+            "penalty",
+            "vendor"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1349.58
+        },
+        {
+          "query": "acceptance testing",
+          "retrieved": [
+            "acceptance",
+            "payment",
+            "vendor"
+          ],
+          "expected": [
+            "acceptance",
+            "payment",
+            "vendor"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Acceptance testing (acceptance) is relevant, with downstream obligations including final customer payment (payment) and vendor support handover (vendor).",
+          "citations": [
+            "acceptance",
+            "payment",
+            "vendor"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1214.2
+        },
+        {
+          "query": "service activation",
+          "retrieved": [
+            "launch",
+            "penalty"
+          ],
+          "expected": [
+            "launch",
+            "penalty"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Service activation is governed by the 'launch' provision, which states it occurs two calendar days after production delivery. The downstream obligation is defined in the 'penalty' provision, which states that a delay in service activation exceeding five calendar days incurs a charge of USD 500 per excess day, capped at USD 10,000.",
+          "citations": [
+            "launch",
+            "penalty"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1936.16
+        },
+        {
+          "query": "security certification",
+          "retrieved": [
+            "review0",
+            "work0",
+            "pay0",
+            "charge0"
+          ],
+          "expected": [
+            "work0",
+            "review0",
+            "pay0",
+            "charge0"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "The provisions relevant to security certification and its downstream obligations include the completion deadline for Security certification (work0), the timeline for Security certification approval (review0), the payment obligation tied to approval (pay0), and the charges applicable for approval delays (charge0).",
+          "citations": [
+            "charge0",
+            "pay0",
+            "review0",
+            "work0"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1694.21
+        },
+        {
+          "query": "data migration",
+          "retrieved": [
+            "review1",
+            "work1",
+            "pay1",
+            "charge1"
+          ],
+          "expected": [
+            "work1",
+            "review1",
+            "pay1",
+            "charge1"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Data migration must be completed on 2027-01-19 (work1). Approval completes five calendar days after Data migration (review1), which triggers downstream obligations: USD 17000 is payable ten calendar days after Data migration approval (pay1), and approval delays beyond 3 calendar days incur USD 250 per excess day capped at USD 5000 (charge1).",
+          "citations": [
+            "charge1",
+            "pay1",
+            "review1",
+            "work1"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1324.42
+        },
+        {
+          "query": "disaster recovery",
+          "retrieved": [
+            "work2",
+            "pay2",
+            "review2",
+            "charge2"
+          ],
+          "expected": [
+            "work2",
+            "review2",
+            "pay2",
+            "charge2"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "The relevant provision for disaster recovery is 'Disaster recovery' (work2), which requires disaster recovery to be completed by 2027-01-23. The downstream obligations include 'Disaster recovery approval' (review2), stating that approval completes five calendar days after disaster recovery; 'Disaster recovery settlement' (pay2), which requires USD 22000 to be payable ten calendar days after disaster recovery approval; and 'Disaster recovery delay charge' (charge2), which specifies that approval delays beyond 4 calendar days incur USD 300 per excess day capped at USD 5000.",
+          "citations": [
+            "charge2",
+            "pay2",
+            "review2",
+            "work2"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1470.92
+        },
+        {
+          "query": "regional rollout",
+          "retrieved": [
+            "work3",
+            "pay3",
+            "review3",
+            "charge3"
+          ],
+          "expected": [
+            "work3",
+            "review3",
+            "pay3",
+            "charge3"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "The regional rollout is governed by provisions requiring completion on 2027-01-27 (work3), approval completion five calendar days after rollout (review3), a payment of USD 27000 ten calendar days after rollout approval (pay3), and delay charges of USD 350 per excess day capped at USD 5000 if approval is delayed beyond 5 calendar days (charge3).",
+          "citations": [
+            "charge3",
+            "pay3",
+            "review3",
+            "work3"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1202.26
+        },
+        {
+          "query": "hardware provisioning",
+          "retrieved": [
+            "work4",
+            "review4",
+            "pay4",
+            "charge4"
+          ],
+          "expected": [
+            "work4",
+            "review4",
+            "pay4",
+            "charge4"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Hardware provisioning is mandated by provision work4 (to be completed on 2027-01-31), with downstream obligations including approval (review4), settlement (pay4), and potential delay charges (charge4).",
+          "citations": [
+            "charge4",
+            "pay4",
+            "review4",
+            "work4"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1091.19
+        },
+        {
+          "query": "customer onboarding",
+          "retrieved": [
+            "work5",
+            "review5",
+            "pay5",
+            "charge5"
+          ],
+          "expected": [
+            "work5",
+            "review5",
+            "pay5",
+            "charge5"
+          ],
+          "backend": "Relate native full-text + vector indexes",
+          "retrieval_recall": 1.0,
+          "answer": "Customer onboarding must be completed by 2027-02-04 (work5), which triggers downstream obligations including approval completing five calendar days after onboarding (review5), payment of USD 37,000 ten calendar days after approval (pay5), and potential delay charges of USD 450 per excess day capped at USD 5,000 if approval is delayed beyond 7 calendar days (charge5).",
+          "citations": [
+            "charge5",
+            "pay5",
+            "review5",
+            "work5"
+          ],
+          "citation_recall": 1.0,
+          "citation_precision": 1.0,
+          "unsupported_citations": [],
+          "elapsed_ms": 1851.41
+        }
+      ],
+      "mean_retrieval_recall": 1.0,
+      "mean_citation_recall": 1.0
+    }
+  ]
+}

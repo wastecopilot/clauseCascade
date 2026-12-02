@@ -1,0 +1,25 @@
+FICTIONAL DEMONSTRATION AGREEMENT — Enterprise service remedies
+
+ESR §0.2 — Security certification delay charge
+Approval delays beyond 2 calendar days incur USD 200 per excess day capped at USD 5000.
+Baseline date: 2027-01-20.
+
+ESR §1.2 — Data migration delay charge
+Approval delays beyond 3 calendar days incur USD 250 per excess day capped at USD 5000.
+Baseline date: 2027-01-24.
+
+ESR §2.2 — Disaster recovery delay charge
+Approval delays beyond 4 calendar days incur USD 300 per excess day capped at USD 5000.
+Baseline date: 2027-01-28.
+
+ESR §3.2 — Regional rollout delay charge
+Approval delays beyond 5 calendar days incur USD 350 per excess day capped at USD 5000.
+Baseline date: 2027-02-01.
+
+ESR §4.2 — Hardware provisioning delay charge
+Approval delays beyond 6 calendar days incur USD 400 per excess day capped at USD 5000.
+Baseline date: 2027-02-05.
+
+ESR §5.2 — Customer onboarding delay charge
+Approval delays beyond 7 calendar days incur USD 450 per excess day capped at USD 5000.
+Baseline date: 2027-02-09.

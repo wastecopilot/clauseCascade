@@ -1,0 +1,20 @@
+Statement of Work | SOW §4.2
+The supplier shall deliver the production build on 2027-01-15.
+
+Statement of Work | SOW §5.1
+Acceptance testing completes seven calendar days after production delivery.
+
+Master Service Agreement | MSA §8.1
+USD 80,000 is payable fourteen calendar days after acceptance testing completes.
+
+Service Level Agreement | SLA §3.2
+Service activation occurs two calendar days after production delivery.
+
+Service Level Agreement | SLA §6.1
+A delay in service activation exceeding five calendar days incurs USD 500 per excess day, capped at USD 10,000.
+
+Vendor Agreement | VA §2.3
+Vendor support handover occurs three calendar days after acceptance testing completes.
+
+Training Agreement | TA §1.1
+Training starts on 2027-01-10 independently of delivery.

@@ -1,0 +1,29 @@
+FICTIONAL DEMONSTRATION AGREEMENT — Enterprise payment schedule
+
+EPS §t.1 — Final customer payment
+USD 80,000 is payable fourteen calendar days after acceptance testing completes.
+Baseline date: 2027-02-05.
+
+EPS §0.1 — Security certification settlement
+USD 12000 is payable ten calendar days after Security certification approval.
+Baseline date: 2027-01-30.
+
+EPS §1.1 — Data migration settlement
+USD 17000 is payable ten calendar days after Data migration approval.
+Baseline date: 2027-02-03.
+
+EPS §2.1 — Disaster recovery settlement
+USD 22000 is payable ten calendar days after Disaster recovery approval.
+Baseline date: 2027-02-07.
+
+EPS §3.1 — Regional rollout settlement
+USD 27000 is payable ten calendar days after Regional rollout approval.
+Baseline date: 2027-02-11.
+
+EPS §4.1 — Hardware provisioning settlement
+USD 32000 is payable ten calendar days after Hardware provisioning approval.
+Baseline date: 2027-02-15.
+
+EPS §5.1 — Customer onboarding settlement
+USD 37000 is payable ten calendar days after Customer onboarding approval.
+Baseline date: 2027-02-19.

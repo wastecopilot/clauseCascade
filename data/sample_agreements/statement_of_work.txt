@@ -1,0 +1,9 @@
+FICTIONAL DEMONSTRATION AGREEMENT — Statement of Work
+
+SOW §4.2 — Production delivery
+The supplier shall deliver the production build on 2027-01-15.
+Baseline date: 2027-01-15.
+
+SOW §5.1 — Acceptance testing
+Acceptance testing completes seven calendar days after production delivery.
+Baseline date: 2027-01-22.

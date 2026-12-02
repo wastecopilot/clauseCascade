@@ -1,0 +1,9 @@
+FICTIONAL DEMONSTRATION AGREEMENT — Customer success agreement
+
+Customer success agreement §28 — Customer onboarding
+Customer onboarding must be completed on 2027-02-04.
+Baseline date: 2027-02-04.
+
+Customer success agreement §29 — Customer onboarding approval
+Approval completes five calendar days after Customer onboarding.
+Baseline date: 2027-02-09.

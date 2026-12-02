@@ -1,0 +1,9 @@
+FICTIONAL DEMONSTRATION AGREEMENT — Security addendum
+
+Security addendum §8 — Security certification
+Security certification must be completed on 2027-01-15.
+Baseline date: 2027-01-15.
+
+Security addendum §9 — Security certification approval
+Approval completes five calendar days after Security certification.
+Baseline date: 2027-01-20.

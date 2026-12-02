@@ -1,0 +1,9 @@
+FICTIONAL DEMONSTRATION AGREEMENT — Continuity agreement
+
+Continuity agreement §16 — Disaster recovery
+Disaster recovery must be completed on 2027-01-23.
+Baseline date: 2027-01-23.
+
+Continuity agreement §17 — Disaster recovery approval
+Approval completes five calendar days after Disaster recovery.
+Baseline date: 2027-01-28.

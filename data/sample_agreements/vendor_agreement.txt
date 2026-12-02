@@ -1,0 +1,5 @@
+FICTIONAL DEMONSTRATION AGREEMENT — Vendor Agreement
+
+VA §2.3 — Support handover
+Vendor support handover occurs three calendar days after acceptance testing completes.
+Baseline date: 2027-01-25.

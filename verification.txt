@@ -1,0 +1,30 @@
+﻿ClauseCascade V5 - Verification Record
+Date: December 2, 2026
+Platform: Windows, Python 3.12
+Native engine: RelateDB 1.4.0
+PASS: Clean virtual environment installation
+PASS: 33/33 automated regression tests
+PASS: 102/102 synthetic simulation cases
+PASS: Native full-text and vector indexing
+PASS: Native database persistence
+PASS: Desktop and mobile browser regression
+PASS: Live Gemini document extraction
+PASS: Gemini agentic tool calling
+PASS: MCP handshake and tool execution
+PASS: Dependency consistency (pip check)
+PASS: Initial credential pattern scan
+Inspectable database:
+data/enterprise_sample.rl
+31 provisions, 23 relationships
+Native indexes initialized.
+Recorded native benchmark: 25.81 ms
+Fresh-environment benchmark: 26.77 ms
+Final clean-environment test suite:
+33 tests in 1.767 seconds, all passing.
+Limitations:
+Synthetic fictional evaluation data.
+No independent legal accuracy validation.
+Cross-platform acceptance testing not completed.
+Live PDF extraction verified; subsequent PDF-derived
+portfolio import requires final manual verification.
+Dependency vulnerability and license audits are not exhaustive.

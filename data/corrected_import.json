@@ -1,0 +1,96 @@
+{
+  "name": "Fictional Demonstration Agreement Portfolio",
+  "clauses": [
+    {
+      "id": "SOW-4-2",
+      "contract": "statement_of_work.txt",
+      "title": "Production delivery",
+      "evidence": "SOW §4.2 — Production delivery\nThe supplier shall deliver the production build on 2027-01-15.\nBaseline date: 2027-01-15.",
+      "reference": "SOW §4.2 · p. 1",
+      "kind": "milestone",
+      "baseline": "2027-01-15",
+      "amount": 0,
+      "grace": 0,
+      "rate": 0,
+      "cap": 0
+    },
+    {
+      "id": "SLA-3-2",
+      "contract": "service_level_agreement.txt",
+      "title": "Service activation",
+      "evidence": "SLA §3.2 — Service activation\nService activation occurs two calendar days after production delivery.\nBaseline date: 2027-01-17.",
+      "reference": "SLA §3.2 · p. 1",
+      "kind": "milestone",
+      "baseline": "2027-01-17",
+      "amount": 0,
+      "grace": 0,
+      "rate": 0,
+      "cap": 0
+    },
+    {
+      "id": "SLA-6-1",
+      "contract": "service_level_agreement.txt",
+      "title": "Late activation charge",
+      "evidence": "SLA §6.1 — Late activation charge\nA delay in service activation exceeding five calendar days incurs USD 500 per excess day, capped at USD 10,000.\nBaseline date: 2027-01-17.",
+      "reference": "SLA §6.1 · p. 1",
+      "kind": "penalty",
+      "baseline": "2027-01-17",
+      "amount": 0,
+      "grace": 5,
+      "rate": 500,
+      "cap": 10000
+    },
+    {
+      "id": "SOW-5-1",
+      "contract": "statement_of_work.txt",
+      "title": "Acceptance testing",
+      "evidence": "SOW §5.1 — Acceptance testing\nAcceptance testing completes seven calendar days after production delivery.\nBaseline date: 2027-01-22.",
+      "reference": "SOW §5.1 · p. 1",
+      "kind": "milestone",
+      "baseline": "2027-01-22",
+      "amount": 0,
+      "grace": 0,
+      "rate": 0,
+      "cap": 0
+    },
+    {
+      "id": "VA-2-3",
+      "contract": "vendor_agreement.txt",
+      "title": "Support handover",
+      "evidence": "VA §2.3 — Support handover\nVendor support handover occurs three calendar days after acceptance testing completes.\nBaseline date: 2027-01-25.",
+      "reference": "VA §2.3 · p. 1",
+      "kind": "milestone",
+      "baseline": "2027-01-25",
+      "amount": 0,
+      "grace": 0,
+      "rate": 0,
+      "cap": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "SOW-4-2",
+      "target": "SLA-3-2",
+      "reason": "Service activation occurs two calendar days after production delivery.",
+      "buffer": 0
+    },
+    {
+      "source": "SOW-4-2",
+      "target": "SOW-5-1",
+      "reason": "Acceptance testing completes seven calendar days after production delivery.",
+      "buffer": 0
+    },
+    {
+      "source": "SLA-3-2",
+      "target": "SLA-6-1",
+      "reason": "Late activation charge applies to a delay in service activation.",
+      "buffer": 0
+    },
+    {
+      "source": "SOW-5-1",
+      "target": "VA-2-3",
+      "reason": "Vendor support handover occurs three calendar days after acceptance testing completes.",
+      "buffer": 0
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "name": "Northstar / Atlas · buffered rollout",
+  "clauses": [
+    {
+      "id": "delivery",
+      "contract": "Statement of Work",
+      "title": "Production delivery",
+      "reference": "SOW §4.2",
+      "evidence": "The supplier shall deliver the production build on 2027-01-15.",
+      "kind": "milestone",
+      "baseline": "2027-01-15"
+    },
+    {
+      "id": "acceptance",
+      "contract": "Statement of Work",
+      "title": "Acceptance testing",
+      "reference": "SOW §5.1",
+      "evidence": "Acceptance testing completes seven calendar days after production delivery. Three days of approved schedule float absorb delivery delay. Three days of approved schedule float absorb delay.",
+      "kind": "obligation",
+      "baseline": "2027-01-22"
+    },
+    {
+      "id": "payment",
+      "contract": "Master Service Agreement",
+      "title": "Final customer payment",
+      "reference": "MSA §8.1",
+      "evidence": "USD 80,000 is payable fourteen calendar days after acceptance testing completes.",
+      "kind": "payment",
+      "baseline": "2027-02-05",
+      "amount": 80000
+    },
+    {
+      "id": "launch",
+      "contract": "Service Level Agreement",
+      "title": "Service activation",
+      "reference": "SLA §3.2",
+      "evidence": "Service activation occurs two calendar days after production delivery.",
+      "kind": "obligation",
+      "baseline": "2027-01-17"
+    },
+    {
+      "id": "penalty",
+      "contract": "Service Level Agreement",
+      "title": "Late activation charge",
+      "reference": "SLA §6.1",
+      "evidence": "A delay in service activation exceeding five calendar days incurs USD 500 per excess day, capped at USD 10,000.",
+      "kind": "penalty",
+      "baseline": "2027-01-17",
+      "grace": 5,
+      "rate": 500,
+      "cap": 10000
+    },
+    {
+      "id": "vendor",
+      "contract": "Vendor Agreement",
+      "title": "Support handover",
+      "reference": "VA §2.3",
+      "evidence": "Vendor support handover occurs three calendar days after acceptance testing completes.",
+      "kind": "obligation",
+      "baseline": "2027-01-25"
+    },
+    {
+      "id": "training",
+      "contract": "Training Agreement",
+      "title": "Independent training kickoff",
+      "reference": "TA §1.1",
+      "evidence": "Training starts on 2027-01-10 independently of delivery.",
+      "kind": "milestone",
+      "baseline": "2027-01-10"
+    }
+  ],
+  "edges": [
+    {
+      "source": "delivery",
+      "target": "acceptance",
+      "reason": "Testing completes seven days after delivery (SOW §5.1). Three days of approved schedule float absorb delay.",
+      "buffer": 3
+    },
+    {
+      "source": "acceptance",
+      "target": "payment",
+      "reason": "Payment falls due fourteen days after acceptance (MSA §8.1)."
+    },
+    {
+      "source": "delivery",
+      "target": "launch",
+      "reason": "Activation follows delivery (SLA §3.2)."
+    },
+    {
+      "source": "launch",
+      "target": "penalty",
+      "reason": "Late activation activates the charge after grace (SLA §6.1)."
+    },
+    {
+      "source": "acceptance",
+      "target": "vendor",
+      "reason": "Handover follows acceptance (VA §2.3)."
+    }
+  ]
+}

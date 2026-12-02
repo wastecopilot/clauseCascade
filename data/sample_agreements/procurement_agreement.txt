@@ -1,0 +1,9 @@
+FICTIONAL DEMONSTRATION AGREEMENT — Procurement agreement
+
+Procurement agreement §24 — Hardware provisioning
+Hardware provisioning must be completed on 2027-01-31.
+Baseline date: 2027-01-31.
+
+Procurement agreement §25 — Hardware provisioning approval
+Approval completes five calendar days after Hardware provisioning.
+Baseline date: 2027-02-05.
