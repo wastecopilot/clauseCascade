@@ -76,8 +76,3 @@ Runs an isolated preview instance on port 8765 and tests eight screens, empty in
 
 ## Submission and scope
 Public repository, topic `relate`, optional `relate-neo4j-hackathon`, original work, setup, working demo and <=2-minute public video. Disclose significant AI-assisted coding, UI, sample content and documentation. Fictional datasets authored for this project, not actual legal agreements. Review third-party dependency licenses and official rules. Core frontend remains HTML/CSS/JS with custom SVG logo and graph; no React or LangGraph dependency. AI agent uses explicit function-calling orchestration instead. No production auth, OCR, semantic embedding model, general legal rule interpreter, or independent legal benchmark. Native indexing, real provider requests, actual MCP client handshake, and full browser verification remain local acceptance checks. See verification.txt for executed tests. Keep private keys, workspace data and real contracts out of GitHub. Stop server before copying an inspectable fictional `.rl` sample; do not commit private workspace files.
-## Application Preview
-### Desktop Interface
-![ClauseCascade Desktop](docs/screenshots/desktop.png)
-### Mobile Interface
-![ClauseCascade Mobile](docs/screenshots/mobile.png)
