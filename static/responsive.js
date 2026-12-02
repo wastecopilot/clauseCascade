@@ -1,0 +1,10 @@
+/* Presentation only: no API calls or changes to portfolio state. */
+(()=>{
+ const nav=document.getElementById('nav-toggle'),side=document.getElementById('sidebar'),back=document.getElementById('nav-backdrop'),toggle=document.getElementById('actions-toggle'),actions=document.getElementById('portfolio-actions'),mobile=matchMedia('(max-width:800px)');
+ function drawer(open,restore=false){document.body.classList.toggle('nav-open',open);nav.setAttribute('aria-expanded',String(open));nav.setAttribute('aria-label',open?'Close navigation':'Open navigation');back.hidden=!open;if(open){menu(false);side.querySelector('button')?.focus()}else if(restore)nav.focus()}
+ function menu(open){actions.classList.toggle('is-open',open);toggle.setAttribute('aria-expanded',String(open))}
+ nav.addEventListener('click',()=>drawer(!document.body.classList.contains('nav-open')));back.addEventListener('click',()=>drawer(false,true));toggle.addEventListener('click',()=>menu(!actions.classList.contains('is-open')));
+ side.addEventListener('click',e=>{if(e.target.closest('[data-view]')&&mobile.matches)drawer(false,true)});actions.addEventListener('click',e=>{if(e.target.closest('button,a'))menu(false)});
+ document.addEventListener('click',e=>{if(!actions.contains(e.target)&&!toggle.contains(e.target))menu(false);if(e.target.closest('#fit-graph')){const c=document.getElementById('canvas');if(c){c.classList.toggle('is-fit');c.scrollTo(0,0);e.target.setAttribute('aria-pressed',String(c.classList.contains('is-fit')))}}});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(document.body.classList.contains('nav-open'))drawer(false,true);menu(false)}if(e.key==='Tab'&&document.body.classList.contains('nav-open')){const items=[...side.querySelectorAll('button,a')];if(!items.length)return;const first=items[0],last=items.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});mobile.addEventListener('change',()=>{drawer(false);menu(false)});
+})();

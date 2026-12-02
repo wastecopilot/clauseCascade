@@ -1,10 +1,10 @@
-# ClauseCascade V5 — submission candidate
+# Technical guide
 
 Local-first connected contract intelligence: review agreements, build a persistent Relate graph, and simulate the downstream financial effects of a delay. Fictional example agreements; decision support, not legal advice. Native Relate is required for submission; explicitly labeled preview mode is for development only.
 
 ## Install once, start daily (Windows)
 
-Use Python 3.12. Extract the clean ZIP into a folder. From PowerShell in that folder:
+Use Python 3.12. Clone the repository and open PowerShell in its root directory:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\setup.ps1
@@ -18,12 +18,6 @@ powershell -ExecutionPolicy Bypass -File .\start.ps1
 ```
 
 The first command is optional for graph-only usage. Open http://127.0.0.1:8000. Only setup installs packages; normal startup never reinstalls them. Alternatively use `.venv\Scripts\python.exe app.py`. On Linux/macOS create a Python 3.12 virtual environment, install requirements.txt, copy .env.example to .env, and run `python app.py`. Keep the server bound to loopback; it has no multi-user authentication.
-
-## Upgrade from V4.2 without losing local data
-
-The archive has files at its root. Stop the server. Download the ZIP and use PowerShell `Expand-Archive` to extract directly into the current project folder. Do not extract into a nested folder. No `.env`, `.venv`, workspace, or requirements-lock.txt is bundled. Keep your existing dependency lock and verified backup. For publishing, prefer a fresh extraction, not a folder containing old nested ZIP updates.
-
-**Important:** Existing portfolios are not silently migrated. If you see a legacy-buffer warning, import `data/corrected_import.json` through Contracts → Import reviewed portfolio, review the JSON, click Validate & import and confirm. This fixture is the user's exported fictional three-document example, with buffers 2, 7 and 3 corrected to zero. It preserves baseline dates, evidence, grace and charge rates. The original erroneous export is retained under `tests/fixtures/offset_confusion.json`. The corrected 20-day scenario should show $7,500 potential charge, $0 payment postponed and five affected clauses. This release blocks new recorded simulations and AI investigation on legacy unsupported buffers, but read-only comparisons remain available as explicitly flagged previews.
 
 ## Semantics and limitations
 
@@ -41,9 +35,9 @@ Native engine pinned to 1.4.0. Clause nodes and TRIGGERS edges with parameterize
 ## MCP integration
 Option A: app-specific read-only tools via MCP stdio. Start app on default port 8000, then install `requirements-mcp.txt` and use this MCP client configuration (replace absolute paths):
 ```json
-{"mcpServers":{"clausecascade":{"command":"C:/path/ClauseCascadeFinal/.venv/Scripts/python.exe","args":["C:/path/ClauseCascadeFinal/mcp_server.py"]}}}
+{"mcpServers":{"clausecascade":{"command":"C:/path/clauseCascade/.venv/Scripts/python.exe","args":["C:/path/clauseCascade/mcp_server.py"]}}}
 ```
-Tools: portfolio, search_evidence, compare_delay. They call local HTTP endpoints and do not modify graph or history. MCP SDK is optional. For a real local protocol test, keep the app running and execute `python mcp_smoke.py` in a second terminal. The smoke test verifies initialization, tool discovery, all three tools and unchanged history. MCP SDK and native client execution remain local acceptance checks.
+Tools: portfolio, search_evidence, compare_delay. They call local HTTP endpoints and do not modify graph or history. MCP SDK is optional. For a real local protocol test, keep the app running and execute `python mcp_smoke.py` in a second terminal. The smoke test verifies initialization, tool discovery, all three tools and unchanged history. The app-specific MCP smoke test passed locally. The official native CLI connection is a separate optional workflow.
 
 Option B: Relate's native MCP server: install the official CLI from https://relatedb.ai/docs/get-started/install/, stop the application to release the single-file write lock, find the actual filename in Developer console or `workspace/native/current.json`, then run:
 ```powershell
@@ -72,7 +66,7 @@ Browser suite:
 .\.venv\Scripts\python.exe -m playwright install chromium
 .\.venv\Scripts\python.exe browser_test.py
 ```
-Runs an isolated preview instance on port 8765 and tests eight screens, empty input, retrieval, simulation, comparison, enterprise loading, evaluation, graph search, upload validation and dialog behavior. Captures desktop/mobile screenshots on success. For a native UI check, start the app normally and repeat the same workflows. CI runs native unit tests plus Chromium smoke tests. Build environment blocked Chromium localhost navigation; see verification.txt. Do not claim a browser pass until suite completes on your machine.
+Runs an isolated preview instance on port 8765 and tests eight screens, empty input, retrieval, simulation, comparison, enterprise loading, evaluation, graph search, upload validation and dialog behavior. The responsive suite separately checks all eight views at five viewport widths. For a native UI check, start the app normally and repeat the same workflows. CI runs native unit tests plus Chromium smoke tests. See verification.txt for recorded local results.
 
 ## Submission and scope
-Public repository, topic `relate`, optional `relate-neo4j-hackathon`, original work, setup, working demo and <=2-minute public video. Disclose significant AI-assisted coding, UI, sample content and documentation. Fictional datasets authored for this project, not actual legal agreements. Review third-party dependency licenses and official rules. Core frontend remains HTML/CSS/JS with custom SVG logo and graph; no React or LangGraph dependency. AI agent uses explicit function-calling orchestration instead. No production auth, OCR, semantic embedding model, general legal rule interpreter, or independent legal benchmark. Native indexing, real provider requests, actual MCP client handshake, and full browser verification remain local acceptance checks. See verification.txt for executed tests. Keep private keys, workspace data and real contracts out of GitHub. Stop server before copying an inspectable fictional `.rl` sample; do not commit private workspace files.
+Public repository, topic `relate`, optional `relate-neo4j-hackathon`, original work, setup, working demo and <=2-minute public video. Disclose significant AI-assisted coding, UI, sample content and documentation. Fictional datasets authored for this project, not actual legal agreements. Review third-party dependency licenses and official rules. Core frontend remains HTML/CSS/JS with custom SVG logo and graph; no React or LangGraph dependency. AI agent uses explicit function-calling orchestration instead. No production auth, OCR, semantic embedding model, general legal rule interpreter, or independent legal benchmark. Native indexing, live provider requests and app-specific MCP handshake were verified locally. See verification.txt for executed tests. Keep private keys, workspace data and real contracts out of GitHub. Stop server before copying an inspectable fictional `.rl` sample; do not commit private workspace files.
